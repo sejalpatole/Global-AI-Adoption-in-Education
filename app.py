@@ -1,6 +1,7 @@
 from flask import Flask, render_template, request, jsonify
 import pandas as pd
 from pathlib import Path
+import os
 
 app = Flask(__name__)
 DATA_PATH = Path(__file__).parent / "Global_AI_in_Education_Cleaned.csv"
@@ -106,4 +107,8 @@ def dashboard_data():
     })
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(
+        host="0.0.0.0",
+        port=int(os.environ.get("PORT", 5000)),
+        debug=False
+    )
