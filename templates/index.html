@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Global AI Adoption in Education</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div><div class="eyebrow">GLOBAL EDUCATION INTELLIGENCE</div><h1>Global AI Adoption in Education</h1>
+  <p>Comprehensive Global Performance Intelligence Report · 2015–2026</p></div>
+  <div class="badge">DATA ANALYTICS CAPSTONE</div>
+</header>
+<main>
+  <section class="filters panel">
+    <div class="section-heading"><div><span class="eyebrow">EXPLORE THE DATA</span><h2>Dashboard Filters</h2></div>
+    <button id="reset" class="reset">Reset filters ↺</button></div>
+    <div class="filter-grid">
+      <label>Country<select id="country"><option>All</option></select></label>
+      <label>Region<select id="region"><option>All</option></select></label>
+      <label>Year<select id="year"><option>All</option></select></label>
+      <label>Top AI Tool<select id="tool"><option>All</option></select></label>
+      <label>Government Policy<select id="policy"><option>All</option></select></label>
+    </div>
+  </section>
+  <section class="kpi-grid" id="kpis">
+    <article class="kpi"><span>Countries</span><strong id="k-countries">—</strong><small>Distinct countries</small></article>
+    <article class="kpi"><span>Regions</span><strong id="k-regions">—</strong><small>Global regions</small></article>
+    <article class="kpi"><span>Student AI Usage</span><strong id="k-student">—</strong><small>Average usage (%)</small></article>
+    <article class="kpi"><span>Teacher AI Usage</span><strong id="k-teacher">—</strong><small>Average usage (%)</small></article>
+    <article class="kpi"><span>School AI Adoption</span><strong id="k-school">—</strong><small>Average adoption (%)</small></article>
+    <article class="kpi"><span>Daily AI Usage</span><strong id="k-daily">—</strong><small>Average minutes</small></article>
+  </section>
+  <div class="section-heading charts-title"><div><span class="eyebrow">VISUAL ANALYSIS</span><h2>Global Adoption Insights</h2></div><span id="record-count" class="record-count"></span></div>
+  <section class="chart-grid">
+    <article class="panel chart-card wide"><h3>Geographic Trends in School AI Adoption</h3><div id="map" class="chart"></div></article>
+    <article class="panel chart-card"><h3>Country-Level AI Usage in Daily Practice</h3><div id="daily" class="chart"></div></article>
+    <article class="panel chart-card"><h3>Student vs Teacher AI Usage</h3><div id="student_teacher" class="chart"></div></article>
+    <article class="panel chart-card"><h3>AI Adoption Journey (2015–2026)</h3><div id="timeline" class="chart"></div></article>
+    <article class="panel chart-card"><h3>Comparison of Leading AI Tools</h3><div id="tools" class="chart"></div></article>
+    <article class="panel chart-card"><h3>Urban vs Rural AI Usage</h3><div id="urban_rural" class="chart"></div></article>
+    <article class="panel chart-card"><h3>School Adoption Across Regions</h3><div id="region_year" class="chart"></div></article>
+    <article class="panel chart-card"><h3>AI Adoption Level Breakdown</h3><div id="adoption" class="chart"></div></article>
+    <article class="panel chart-card"><h3>Gender Gap in AI Usage</h3><div id="gender_gap" class="chart"></div></article>
+  </section>
+  <section class="notes panel">
+    <h2>How to interpret this report</h2>
+    <p>Adoption levels are grouped for this project as Low (&lt;25%), Moderate (25% to &lt;50%), and High (≥50%). These are analytical categories, not official international standards.</p>
+    <p>“Comparison of Leading AI Tools” counts dataset records by the reported top tool; it should not be interpreted as market share or number of users. The 2026 data covers January–April only, so its annual trend is incomplete.</p>
+    <p>Government policy values marked “Not reported” represent missing source entries, not confirmation that a country has no policy.</p>
+  </section>
+  <footer>Global AI Adoption in Education · Data Analytics Capstone</footer>
+</main>
+<script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+</body></html>
