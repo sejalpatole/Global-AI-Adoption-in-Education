@@ -495,7 +495,7 @@ The following technologies and resources were used during the development of thi
 
 **Project Demonstration Video:** https://youtu.be/WMM_ZrSYcxk
 
-**Dashboard Link:** Currently running locally using Flask (`http://127.0.0.1:5000`). Public deployment is pending.
+**Dashboard Link:** https://global-ai-education-dashboard.onrender.com/
 
 ---
 
